@@ -1,0 +1,40 @@
+﻿=================================================================
+  RISK SCORING SANITY CHECK
+=================================================================
+
+Label                         CNN    Risk   Result
+-----------------------------------------------------------------
+python : Traceback (most 
+recent call last):
+At line:1 char:1
++ python test_risk.py 2>&1 | 
+Out-File -FilePath 
+test_risk_output.txt -E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Traceba  
+  ck (most recent call las   
+ t)::String) [], RemoteEx    
+ception
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+  File "D:\edge 
+downloads\ShadowKYC-main (1)\
+ShadowKYC-main\test_risk.py",
+ line 67, in <module>
+    print(f"  {label:<24} 
+{dp:>6.2f} {risk:>7.3f}   
+{result}  {ok}")
+  File "C:\Users\annma\AppDat
+a\Local\Programs\Python\Pytho
+n310\lib\encodings\cp1252.py"
+, line 19, in encode
+    return codecs.charmap_enc
+ode(input,self.errors,encodin
+g_table)[0]
+UnicodeEncodeError: 
+'charmap' codec can't encode 
+character '\u2705' in 
+position 55: character maps 
+to <undefined>

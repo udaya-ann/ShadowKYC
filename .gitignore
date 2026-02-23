@@ -1,0 +1,29 @@
+# Node.js
+node_modules/
+dist/
+build/
+.npm/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+dataset/
+app/models/*.pth
+frontend/node_modules/
+frontend/dist/
+evidence/
+reports/
+temp_uploads/
+__pycache__/
+*.pyc
+*.log

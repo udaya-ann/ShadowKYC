@@ -1,0 +1,18 @@
+=================================================================
+  RISK SCORING SANITY CHECK
+=================================================================
+
+Label                         CNN    Risk   Result
+-----------------------------------------------------------------
+  REAL - very clean          0.08   0.052   LOW_RISK      PASS
+  REAL - normal              0.20   0.130   LOW_RISK      PASS
+  REAL - borderline          0.38   0.247   LOW_RISK      PASS
+  FAKE - weak signal         0.55   0.358   MEDIUM_RISK   PASS
+  FAKE - moderate            0.62   0.564   HIGH_RISK     PASS
+  FAKE - strong              0.75   0.650   HIGH_RISK     PASS
+  FAKE - certain             0.90   0.650   HIGH_RISK     PASS
+-----------------------------------------------------------------
+
+  Thresholds:  LOW < 0.3  |  MEDIUM 0.3-0.45  |  HIGH >= 0.45
+  CNN weight:  65%   |  Boost x1.4 when CNN > 0.6
+=================================================================
